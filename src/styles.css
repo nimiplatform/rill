@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+:root {
+  /* Rill Daylight — razor-fast operational BI canvas with signature cobalt-indigo #3524c7 */
+  --rill-bg: #f6f7fb;
+  --rill-surface: #ffffff;
+  --rill-surface-subtle: #f1f3f9;
+  --rill-surface-hover: #e9ecf6;
+  --rill-header-bg: #ffffff;
+  --rill-border: #e2e6f0;
+  --rill-border-strong: #cbd2e3;
+
+  --rill-text: #111625;
+  --rill-text-secondary: #434b63;
+  --rill-muted: #6e7791;
+
+  --rill-accent: #3524c7;
+  --rill-accent-mid: #4f46e5;
+  --rill-accent-hover: #2c1da8;
+  --rill-accent-soft: rgba(53, 36, 199, 0.09);
+  --rill-accent-bar: rgba(79, 70, 229, 0.14);
+  --rill-accent-bar-selected: rgba(53, 36, 199, 0.24);
+  --rill-accent-ring: rgba(79, 70, 229, 0.28);
+
+  --rill-positive: #059669;
+  --rill-positive-soft: rgba(5, 150, 105, 0.12);
+  --rill-negative: #dc2626;
+  --rill-negative-soft: rgba(220, 38, 38, 0.11);
+  --rill-amber: #d97706;
+  --rill-amber-soft: rgba(217, 119, 6, 0.12);
+
+  --rill-code-bg: #f4f5fa;
+  --rill-shadow-card: 0 1px 3px rgba(17, 22, 37, 0.05), 0 4px 12px -4px rgba(17, 22, 37, 0.06);
+  --rill-shadow-drawer: -12px 0 36px -8px rgba(17, 22, 37, 0.18);
+}
+
+:root[data-theme='dark'] {
+  /* Rill Obsidian — deep slate operational cockpit with luminous cobalt-indigo #6366f1 */
+  --rill-bg: #0c0f17;
+  --rill-surface: #141824;
+  --rill-surface-subtle: #1b2131;
+  --rill-surface-hover: #232a3e;
+  --rill-header-bg: #111520;
+  --rill-border: #252d42;
+  --rill-border-strong: #37415c;
+
+  --rill-text: #eef1f8;
+  --rill-text-secondary: #bcc4d8;
+  --rill-muted: #7f8aa6;
+
+  --rill-accent: #6366f1;
+  --rill-accent-mid: #818cf8;
+  --rill-accent-hover: #7c7ff6;
+  --rill-accent-soft: rgba(99, 102, 241, 0.17);
+  --rill-accent-bar: rgba(99, 102, 241, 0.2);
+  --rill-accent-bar-selected: rgba(129, 140, 248, 0.32);
+  --rill-accent-ring: rgba(129, 140, 248, 0.36);
+
+  --rill-positive: #34d399;
+  --rill-positive-soft: rgba(52, 211, 153, 0.16);
+  --rill-negative: #fb7185;
+  --rill-negative-soft: rgba(251, 113, 133, 0.16);
+  --rill-amber: #fbbf24;
+  --rill-amber-soft: rgba(251, 191, 36, 0.16);
+
+  --rill-code-bg: #0f131e;
+  --rill-shadow-card: 0 2px 6px rgba(0, 0, 0, 0.3), 0 6px 18px -6px rgba(0, 0, 0, 0.4);
+  --rill-shadow-drawer: -14px 0 42px -6px rgba(0, 0, 0, 0.65);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--rill-bg);
+  color: var(--rill-text);
+  font-family:
+    'Inter',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+code,
+pre,
+textarea.font-mono,
+.font-mono {
+  font-family:
+    'JetBrains Mono',
+    'Fira Code',
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Monaco,
+    Consolas,
+    monospace;
+}
+
+/* Crisp data tables */
+.rill-table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.rill-table th,
+.rill-table td {
+  border-bottom: 1px solid var(--rill-border);
+}
+
+.rill-table tbody tr:hover td {
+  background-color: var(--rill-surface-subtle);
+}
+
+/* Subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--rill-border-strong);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--rill-muted);
+}

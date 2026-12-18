@@ -1,1 +1,0 @@
-ALTER TABLE orgs ADD COLUMN thumbnail_asset_id UUID REFERENCES assets(id) ON DELETE SET NULL;

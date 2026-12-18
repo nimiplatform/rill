@@ -1,0 +1,78 @@
+schema_version: 2
+manifest_role: submitted-input
+profile: standalone
+app_id: io.github.nimiplatform.rill
+public_slug: rill
+carriers:
+  - managed-web
+  - web
+routing_mode: spa
+surface_tone: auto
+access_mode: guest-preview
+locales:
+  en:
+    display_name: Rill
+    summary: Local-first operational BI explorer with interactive time-series sparklines, clickable dimension leaderboard cross-filtering, an in-browser analytical SQL engine, CSV/JSON ingestion, cross-app metrics integration, and an on-demand AI BI & SQL Analyst.
+  zh:
+    display_name: Rill 运营分析工作台
+    summary: 本地优先的现代化运营 BI 探索工作台，提供交互式时序趋势图、维度排行榜联动下钻、浏览器内原生分析型 SQL 引擎、CSV/JSON 数据导入导出、跨应用指标接口及按需 AI BI 与 SQL 分析师。
+app_access:
+  - runtime.consume
+  - integration.provide
+ai_slots:
+  - slot_id: bi_analyst
+    capability_contract: text.generate
+    label: AI BI & SQL Analyst
+    description: Translates natural-language business questions into validated analytical SQL queries, executive summaries, and saved KPI models on demand.
+    required: true
+remote_access:
+  mode: direct
+storage_policy:
+  kind: nimi-mediated-default
+build:
+  output_dir: dist/renderer
+  build_command: pnpm run build
+  test_command: pnpm run test:app
+  targets:
+    desktop-universal:
+      payload_path: dist/renderer
+      runtime_entry: payload/index.html
+      build_command: pnpm run build
+    web:
+      payload_path: dist-web
+      runtime_entry: payload/index.html
+      build_command: pnpm run build:web
+local_development:
+  electron:
+    renderer_origin: http://127.0.0.1:4503
+  web:
+    command: pnpm run dev:web
+    local_port: 4503
+safety_profile:
+  intended_audience: general
+  content_descriptors: []
+  ai:
+    direct_interaction: true
+    interaction_notice: present
+    risk_features: []
+    subject_notice: not-applicable
+    outputs:
+      - modality: text
+        exposure: exportable
+        publication_control: not-applicable
+        in_product_notice: present
+        export_visible_marking: absent
+        machine_readable_marking: absent
+  data_practices:
+    publisher_direct_external_network: false
+    telemetry: []
+    third_party_account: none
+    user_content_sharing: none
+    commercial_features: []
+    sensitive_data_categories: []
+  high_impact_decision_uses: []
+metadata:
+  icon: assets/icon.png
+  author: Rill Data contributors (rilldata/rill); Nimi adaptation contributors
+  homepage_url: https://github.com/nimiplatform/rill
+  support_url: https://github.com/nimiplatform/rill/issues

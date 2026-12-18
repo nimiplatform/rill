@@ -1,2 +1,0 @@
-kind : api
-sql: select id, timestamp, publisher, domain, bid_price from ad_bids where domain = {{ as_sql_string .args.domain }} LIMIT 5

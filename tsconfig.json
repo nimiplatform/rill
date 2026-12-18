@@ -1,48 +1,25 @@
 {
   "compilerOptions": {
-    "moduleResolution": "bundler",
-    "module": "esnext",
-    "lib": ["esnext", "DOM", "DOM.Iterable"],
-    "target": "esnext",
-
-    /**
-      ignoreDeprecations is recommended by the SvelteKit maintainers until SvelteKit 2.0.
-      See: https://github.com/sveltejs/kit/issues/8650#issuecomment-1607282327
-    */
-    "ignoreDeprecations": "5.0",
-    "isolatedModules": true,
-    "resolveJsonModule": true,
-    /**
-      To have warnings/errors of the Svelte compiler at the correct position,
-      enable source maps by default.
-    */
-    "verbatimModuleSyntax": true,
-    "sourceMap": true,
-    "esModuleInterop": true,
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
     "skipLibCheck": true,
-    "forceConsistentCasingInFileNames": true,
-    "experimentalDecorators": true,
+    "moduleResolution": "Bundler",
     "allowImportingTsExtensions": true,
-    "strictNullChecks": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
     "baseUrl": ".",
-    "allowJs": true,
-    "checkJs": true,
     "paths": {
-      "@rilldata/web-admin/*": ["web-admin/src/*"],
-      "@rilldata/web-common/*": ["web-common/src/*"],
-      "@rilldata/web-common/tests/*": ["web-common/tests/*"],
-      "@rilldata/web-integration/tests/*": ["web-integration/tests/*"],
-      "@rilldata/web-local/lib/*": ["web-local/src/lib/*"]
+      "@/*": ["src/*"]
     },
-    "incremental": true,
-    "tsBuildInfoFile": "./node_modules/.cache/tsbuildinfo",
-    "outDir": "dist"
+    "types": ["vitest/globals", "@testing-library/jest-dom"]
   },
-  "include": [
-    "**/*.d.ts",
-    "**/*.ts",
-    "**/*.svelte",
-    "**/rollup.config.js",
-    "scripts/**.js"
-  ]
+  "include": ["src", "vite.config.ts", "vitest.config.ts"]
 }

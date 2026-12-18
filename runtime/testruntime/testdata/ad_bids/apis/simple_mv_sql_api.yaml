@@ -1,3 +1,0 @@
-kind : api
-
-metrics_sql: select pub, dom from ad_bids_metrics WHERE dom = 'msn.com' AND pub IS NOT NULL LIMIT 5
