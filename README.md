@@ -1,3 +1,9 @@
+> **Independent Nimi adaptation** of [rilldata/rill](https://github.com/rilldata/rill)
+>
+> Nimi maintains this unofficial fork. No upstream endorsement is implied. [Report issues with this version to Nimi](https://github.com/nimiplatform/nimi/issues).
+>
+> Upstream maintainers are welcome to take over the integration. We honor requests to remove it even when the license allows continued use. [Adaptation policy](https://github.com/nimiplatform/nimi/blob/main/OPEN_SOURCE_ADAPTATIONS.md) · [ecosystem@nimi.ai](mailto:ecosystem@nimi.ai)
+
 # Rill (Nimi App Adaptation)
 
 Local-first operational BI explorer and analytical SQL workbench adapted from [rilldata/rill](https://github.com/rilldata/rill) (baseline commit `8e8751b`, Apache-2.0 License) for Nimi (`managed-web` + `web` carriers).

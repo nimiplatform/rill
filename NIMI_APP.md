@@ -37,6 +37,6 @@ When connected to Nimi Runtime, Rill passively provides the local integration `i
 
 ## Help & Upstream Project
 
-- Rill Nimi adaptation & issue tracker: https://github.com/nimiplatform/rill/issues
+- [Nimi fork](https://github.com/nimiplatform/rill) · [Report an issue](https://github.com/nimiplatform/nimi/issues)
 - Upstream Rill project (Apache-2.0 License): https://github.com/rilldata/rill
 - Upstream Rill documentation: https://docs.rilldata.com
